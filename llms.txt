@@ -1,0 +1,11 @@
+# Both Ends of the Lion
+
+> Both Ends of the Lion is a pole-course game for iPhone: guide a two-person festival lion across a course of iron poles. Hold anywhere to gather and let go to leap; the head and the tail jump the same distance together, the head onto the next pole and the tail onto the pole the head just left, so both have to land. One hold. Two landings. Coming soon to the App Store. Free to play, no ads, no account, nothing about you is collected.
+
+Facts: 60 routes in four districts (Courtyard; Market Street, with narrow bamboo poles; Harbour Poles, where poles sway; Tide Posts, where poles sink) and a new Daily Route every day. A landing near the centre of a pole is Proud for the head, Rooted for the tail, Roar! for both. A miss is a Stumble and costs one of three drumsticks a route. Three stars a route: reach the drum, one Stumble at most, enough applause. Three helps earned by playing: Drum Cue, Wide Caps, Spare Stick. All 60 routes and the Daily Route are free; three optional purchases: Long Parade (an endless course, bought once), Lion Coats (five coats, looks only, bought once), Bell Box (three of each help, can be bought again). Progress is saved on the device only.
+
+## Pages
+
+- [Both Ends of the Lion](https://nguyenvanlamm.github.io/both-ends-of-the-lion-site/): what the game is, how it plays, what there is to do and what it costs
+- [Support](https://nguyenvanlamm.github.io/both-ends-of-the-lion-site/support.html): contact, how to play, purchases and restoring, progress
+- [Privacy Policy](https://nguyenvanlamm.github.io/both-ends-of-the-lion-site/privacy.html): what stays on the device and what the game never does

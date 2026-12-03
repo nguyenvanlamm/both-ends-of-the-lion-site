@@ -11,12 +11,68 @@
 <meta property="og:description" content="Guide a two-person festival lion across iron poles. Head and tail leap together, so both must land. No ads.">
 <meta property="og:url" content="https://nguyenvanlamm.github.io/both-ends-of-the-lion-site/">
 <meta property="og:image" content="https://nguyenvanlamm.github.io/both-ends-of-the-lion-site/assets/icon-512.png">
+<meta property="og:image:width" content="512">
+<meta property="og:image:height" content="512">
+<meta property="og:image:alt" content="The Both Ends of the Lion app icon.">
+<meta property="og:site_name" content="Both Ends of the Lion">
+<meta property="og:locale" content="en_US">
 <meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="Both Ends of the Lion: one hold, two landings">
+<meta name="twitter:description" content="Guide a two-person festival lion across iron poles. Head and tail leap together, so both must land. No ads.">
+<meta name="twitter:image" content="https://nguyenvanlamm.github.io/both-ends-of-the-lion-site/assets/icon-512.png">
+<meta name="twitter:image:alt" content="The Both Ends of the Lion app icon.">
 <link rel="icon" type="image/png" href="assets/icon-180.png">
 <link rel="apple-touch-icon" href="assets/icon-180.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:ital,opsz,wght@0,6..96,500;0,6..96,700;1,6..96,500&family=Jost:wght@400;500;600&display=swap" rel="stylesheet">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": ["VideoGame", "MobileApplication"],
+      "@id": "https://nguyenvanlamm.github.io/both-ends-of-the-lion-site/#game",
+      "name": "Both Ends of the Lion",
+      "url": "https://nguyenvanlamm.github.io/both-ends-of-the-lion-site/",
+      "description": "A pole-course game for iPhone. Guide a two-person festival lion across a course of iron poles: hold to gather, let go to leap, and the head and the tail jump together, so both have to land. Coming soon to the App Store.",
+      "image": "https://nguyenvanlamm.github.io/both-ends-of-the-lion-site/assets/icon-512.png",
+      "screenshot": [
+        "https://nguyenvanlamm.github.io/both-ends-of-the-lion-site/assets/game.png",
+        "https://nguyenvanlamm.github.io/both-ends-of-the-lion-site/assets/home.png",
+        "https://nguyenvanlamm.github.io/both-ends-of-the-lion-site/assets/end.png"
+      ],
+      "author": { "@type": "Person", "name": "Luong Nguyen" },
+      "copyrightHolder": { "@type": "Person", "name": "Luong Nguyen" },
+      "copyrightYear": 2026,
+      "applicationCategory": "GameApplication",
+      "operatingSystem": "iOS",
+      "gamePlatform": "iPhone",
+      "playMode": "SinglePlayer",
+      "numberOfPlayers": 1,
+      "inLanguage": "en",
+      "creativeWorkStatus": "Coming soon",
+      "isAccessibleForFree": true,
+      "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" },
+      "featureList": [
+        "60 routes in four districts: Courtyard, Market Street, Harbour Poles, Tide Posts",
+        "A new Daily Route every day",
+        "Three helps earned by playing: Drum Cue, Wide Caps, Spare Stick",
+        "Optional purchases: Long Parade, Lion Coats, Bell Box",
+        "No ads, no account, nothing about you is collected"
+      ]
+    },
+    {
+      "@type": "WebSite",
+      "@id": "https://nguyenvanlamm.github.io/both-ends-of-the-lion-site/#site",
+      "name": "Both Ends of the Lion",
+      "url": "https://nguyenvanlamm.github.io/both-ends-of-the-lion-site/",
+      "inLanguage": "en",
+      "about": { "@id": "https://nguyenvanlamm.github.io/both-ends-of-the-lion-site/#game" }
+    }
+  ]
+}
+</script>
 <style>
   :root {
     --lime: #F2EBDA; --line: #E4DAC3; --shadow: #D3C7AA; --paper: #FFFAF0; --ink: #14302F; --muted: #5F5846;
@@ -25,7 +81,8 @@
   * { box-sizing: border-box; }
   body { margin: 0; background: var(--lime); color: var(--ink); font: 400 18px/1.55 "Jost", system-ui, sans-serif; }
   a { color: var(--verm-deep); }
-  a:focus-visible, .cta:focus-visible { outline: 3px solid var(--brass); outline-offset: 3px; }
+  /* Focus ring in ink: brass on lime is 1.93:1, ink on lime is 11.8:1 (>= 3:1 for a focus indicator). */
+  a:focus-visible, .cta:focus-visible { outline: 3px solid var(--ink); outline-offset: 3px; }
   h1, h2, h3, .serif { font-family: "Bodoni Moda", Georgia, serif; font-weight: 700; line-height: 1.1; }
   .wrap { max-width: 1040px; margin: 0 auto; padding: 0 24px; }
 
@@ -33,7 +90,8 @@
   header.top img { width: 44px; height: 44px; border-radius: 10px; }
   header.top .name { font-size: 21px; }
   header.top nav { margin-left: auto; display: flex; gap: 18px; font-weight: 600; }
-  header.top nav a { color: var(--ink); }
+  /* 44px tap height for standalone links; the header row is already 44px tall, so nothing moves. */
+  header.top nav a { color: var(--ink); display: inline-flex; align-items: center; min-height: 44px; }
 
   .hero { display: grid; grid-template-columns: 1.05fr 0.95fr; gap: 40px; align-items: center; padding: 28px 0 56px; }
   .hero h1 { font-size: clamp(44px, 7vw, 76px); letter-spacing: -0.01em; margin: 0 0 16px; }
@@ -77,9 +135,10 @@
   .note { margin: 0 0 18px; color: var(--muted); }
 
   .closing { text-align: center; }
-  .closing p { font-size: clamp(26px, 3.8vw, 36px); margin: 0 0 8px; }
-  footer { border-top: 1.5px solid var(--ink); padding: 24px 0 40px; color: var(--muted); display: flex; gap: 18px; flex-wrap: wrap; }
-  footer a { color: var(--ink); font-weight: 600; }
+  .closing p { font-size: clamp(26px, 3.8vw, 36px); margin: 0 0 8px; text-wrap: balance; }
+  /* Footer links get a 44px tap height; the padding shrinks by the same 8px a side so the footer keeps its size. */
+  footer { border-top: 1.5px solid var(--ink); padding: 16px 0 32px; color: var(--muted); display: flex; align-items: center; gap: 18px; flex-wrap: wrap; }
+  footer a { color: var(--ink); font-weight: 600; display: inline-flex; align-items: center; min-height: 44px; }
   footer span { margin-left: auto; }
 
   @media (max-width: 760px) {
@@ -171,7 +230,7 @@
   <footer>
     <a href="support.html">Support</a>
     <a href="privacy.html">Privacy Policy</a>
-    <span>© 2026 Nguyen Van Lam</span>
+    <span>© 2026 Luong Nguyen</span>
   </footer>
 </div>
 </body>

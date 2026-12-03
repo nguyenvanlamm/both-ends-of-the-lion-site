@@ -1,0 +1,22 @@
+# Both Ends of the Lion: all crawlers welcome, including search and AI bots.
+# Crawlers read robots.txt at the host root (https://nguyenvanlamm.github.io/robots.txt), which should list this
+# site's sitemap; this copy says the same for anyone who looks here.
+User-agent: *
+Allow: /
+Content-Signal: search=yes, ai-input=yes, ai-train=yes
+
+# AI crawlers and assistants, named so the answer is explicit: allowed.
+User-agent: GPTBot
+User-agent: OAI-SearchBot
+User-agent: ChatGPT-User
+User-agent: ClaudeBot
+User-agent: Claude-User
+User-agent: Claude-SearchBot
+User-agent: PerplexityBot
+User-agent: Perplexity-User
+User-agent: Google-Extended
+User-agent: Applebot-Extended
+User-agent: CCBot
+Allow: /
+
+Sitemap: https://nguyenvanlamm.github.io/both-ends-of-the-lion-site/sitemap.xml
