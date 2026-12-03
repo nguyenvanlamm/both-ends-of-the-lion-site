@@ -1,0 +1,178 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Both Ends of the Lion: one hold, two landings</title>
+<meta name="description" content="Guide a two-person festival lion across iron poles. Head and tail leap together, so both must land. 60 free routes, a Daily Route, no ads.">
+<link rel="canonical" href="https://nguyenvanlamm.github.io/both-ends-of-the-lion-site/">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Both Ends of the Lion: one hold, two landings">
+<meta property="og:description" content="Guide a two-person festival lion across iron poles. Head and tail leap together, so both must land. No ads.">
+<meta property="og:url" content="https://nguyenvanlamm.github.io/both-ends-of-the-lion-site/">
+<meta property="og:image" content="https://nguyenvanlamm.github.io/both-ends-of-the-lion-site/assets/icon-512.png">
+<meta name="twitter:card" content="summary">
+<link rel="icon" type="image/png" href="assets/icon-180.png">
+<link rel="apple-touch-icon" href="assets/icon-180.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:ital,opsz,wght@0,6..96,500;0,6..96,700;1,6..96,500&family=Jost:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --lime: #F2EBDA; --line: #E4DAC3; --shadow: #D3C7AA; --paper: #FFFAF0; --ink: #14302F; --muted: #5F5846;
+    --verm: #C8321A; --verm-deep: #9E2410; --teal: #0E6F6C; --brass: #D9A21B; --brass-deep: #B8860B;
+  }
+  * { box-sizing: border-box; }
+  body { margin: 0; background: var(--lime); color: var(--ink); font: 400 18px/1.55 "Jost", system-ui, sans-serif; }
+  a { color: var(--verm-deep); }
+  a:focus-visible, .cta:focus-visible { outline: 3px solid var(--brass); outline-offset: 3px; }
+  h1, h2, h3, .serif { font-family: "Bodoni Moda", Georgia, serif; font-weight: 700; line-height: 1.1; }
+  .wrap { max-width: 1040px; margin: 0 auto; padding: 0 24px; }
+
+  header.top { display: flex; align-items: center; gap: 12px; padding: 20px 0; }
+  header.top img { width: 44px; height: 44px; border-radius: 10px; }
+  header.top .name { font-size: 21px; }
+  header.top nav { margin-left: auto; display: flex; gap: 18px; font-weight: 600; }
+  header.top nav a { color: var(--ink); }
+
+  .hero { display: grid; grid-template-columns: 1.05fr 0.95fr; gap: 40px; align-items: center; padding: 28px 0 56px; }
+  .hero h1 { font-size: clamp(44px, 7vw, 76px); letter-spacing: -0.01em; margin: 0 0 16px; }
+  .hero h1 em { font-weight: 500; color: var(--verm); }
+  .hero p.sub { font-size: 21px; color: var(--muted); max-width: 30em; margin: 0 0 28px; }
+  .cta { display: inline-flex; align-items: center; gap: 14px; background: var(--verm); color: var(--paper); text-decoration: none;
+    border-radius: 6px; padding: 14px 18px 14px 26px; font: 500 24px/1.2 "Bodoni Moda", Georgia, serif; }
+  .cta:hover { background: var(--verm-deep); }
+  .cta .ring { display: inline-grid; place-items: center; width: 36px; height: 36px; border: 2px solid var(--paper); border-radius: 50%;
+    font: 600 18px/1 "Jost", sans-serif; }
+  .soon { display: block; margin-top: 14px; color: var(--muted); font-size: 16px; }
+  .phones { display: flex; justify-content: center; align-items: flex-start; gap: 18px; }
+  .phone { border: 1.5px solid var(--ink); border-radius: 18px; background: var(--paper); padding: 6px; width: min(46%, 236px);
+    box-shadow: 8px 8px 0 var(--shadow); }
+  .phone img { display: block; width: 100%; height: auto; border-radius: 12px; }
+  .phone.low { margin-top: 48px; }
+
+  section { padding: 52px 0; border-top: 1.5px solid var(--ink); }
+  section h2 { font-size: clamp(30px, 4.2vw, 42px); margin: 0 0 22px; }
+  .cards { display: grid; grid-template-columns: repeat(2, 1fr); gap: 16px; }
+  .card { background: var(--paper); border: 1.5px solid var(--ink); border-radius: 6px; padding: 18px 20px; }
+  .card h3 { font-size: 22px; margin: 0 0 6px; }
+  .card p { margin: 0; color: var(--muted); }
+  .word { font-family: "Bodoni Moda", Georgia, serif; font-style: italic; font-weight: 500; color: var(--verm); }
+
+  ol.steps { list-style: none; counter-reset: s; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(3, 1fr); gap: 16px; }
+  ol.steps li { counter-increment: s; background: var(--paper); border: 1.5px solid var(--ink); border-radius: 6px; padding: 16px 18px; }
+  ol.steps li::before { content: counter(s); display: block; font: 700 34px/1.1 "Bodoni Moda", Georgia, serif; color: var(--teal); margin-bottom: 4px; }
+
+  .split { display: grid; grid-template-columns: 1fr 1fr; gap: 40px; align-items: center; }
+  .split ul { margin: 0; padding-left: 1.1em; }
+  .split li { margin-bottom: 10px; }
+  .split li::marker { color: var(--brass-deep); }
+  .split .phone { width: min(70%, 260px); margin: 0 auto; }
+
+  table.cost { width: 100%; border-collapse: collapse; background: var(--paper); border: 1.5px solid var(--ink); }
+  table.cost th, table.cost td { text-align: left; padding: 12px 16px; border-bottom: 1px solid var(--line); vertical-align: top; }
+  table.cost tr:last-child th, table.cost tr:last-child td { border-bottom: 0; }
+  table.cost th { font-family: "Bodoni Moda", Georgia, serif; font-weight: 700; white-space: nowrap; }
+  .plain { margin: 0 0 10px; font-size: 21px; font-weight: 500; }
+  .note { margin: 0 0 18px; color: var(--muted); }
+
+  .closing { text-align: center; }
+  .closing p { font-size: clamp(26px, 3.8vw, 36px); margin: 0 0 8px; }
+  footer { border-top: 1.5px solid var(--ink); padding: 24px 0 40px; color: var(--muted); display: flex; gap: 18px; flex-wrap: wrap; }
+  footer a { color: var(--ink); font-weight: 600; }
+  footer span { margin-left: auto; }
+
+  @media (max-width: 760px) {
+    .hero, .split { grid-template-columns: 1fr; gap: 28px; }
+    .cards, ol.steps { grid-template-columns: 1fr; }
+    header.top nav { gap: 12px; }
+    footer span { margin-left: 0; width: 100%; }
+  }
+  @media (prefers-reduced-motion: no-preference) { html { scroll-behavior: smooth; } }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header class="top">
+    <img src="assets/icon-180.png" alt="" width="44" height="44">
+    <span class="name serif">Both Ends of the Lion</span>
+    <nav aria-label="Pages">
+      <a href="support.html">Support</a>
+      <a href="privacy.html">Privacy</a>
+    </nav>
+  </header>
+
+  <main>
+    <div class="hero">
+      <div>
+        <h1>One hold. <em>Two landings.</em></h1>
+        <p class="sub">Guide a two-person festival lion across a course of iron poles. The head and the tail leap together, so both have to land.</p>
+        <a class="cta" href="#plays">See how it plays <span class="ring" aria-hidden="true">&rsaquo;</span></a>
+        <span class="soon">Coming soon to the App Store.</span>
+      </div>
+      <div class="phones">
+        <div class="phone"><img src="assets/game.png" width="780" height="1688" alt="A route in the Courtyard: the lion stands across two red poles, its tail on one and its head on the next, with the word Rooted beside it and the drumsticks and helps in the panel below."></div>
+        <div class="phone low"><img src="assets/home.png" width="780" height="1688" alt="The home screen: the title Both Ends of the Lion beside the lion on two poles, the Raise the lion button, the Daily Route and the Courtyard's routes with their stars."></div>
+      </div>
+    </div>
+
+    <section aria-labelledby="different">
+      <h2 id="different">What is different</h2>
+      <div class="cards">
+        <div class="card"><h3>Two dancers, one leap</h3><p>The head and the tail jump the same distance at the same moment. The head lands on the next pole; the tail lands on the pole the head just left.</p></div>
+        <div class="card"><h3>Find the hold that suits both</h3><p>Hold longer and both go further. There is one stretch of hold that puts both pairs of feet on iron.</p></div>
+        <div class="card"><h3><span class="word">Proud</span>, <span class="word">Rooted</span>, <span class="word">Roar!</span></h3><p>The head lands near the centre of its pole: Proud. The tail does: Rooted. Both at once and the crowd roars.</p></div>
+        <div class="card"><h3>A stumble costs a drumstick</h3><p>A miss pulls the lion back to where it stood. You have three drumsticks a route, so one bad leap never ends the run.</p></div>
+      </div>
+    </section>
+
+    <section id="plays" aria-labelledby="plays-h">
+      <h2 id="plays-h">How it plays</h2>
+      <ol class="steps">
+        <li>Hold anywhere on the screen to gather.</li>
+        <li>Let go to leap. The head and the tail jump together.</li>
+        <li>Reach the drum at the end of the route. Earn three stars: reach the drum, one Stumble at most, enough applause.</li>
+      </ol>
+    </section>
+
+    <section aria-labelledby="more">
+      <div class="split">
+        <div>
+          <h2 id="more">More to do</h2>
+          <ul>
+            <li>60 routes in four districts: Courtyard; Market Street, with narrow bamboo poles; Harbour Poles, where poles sway; Tide Posts, where poles sink.</li>
+            <li>A new Daily Route every day.</li>
+            <li>Brass bells hang on some poles. Land the head in the centre to ring one.</li>
+            <li>Three helps earned by playing: Drum Cue shows where head and tail will land for three hops, Wide Caps widen the next three poles, Spare Stick gives back a drumstick.</li>
+            <li>A daytime festival courtyard with its own look: red iron poles with white caps, a vermilion lion trimmed in teal and brass, bunting overhead.</li>
+          </ul>
+        </div>
+        <div class="phone"><img src="assets/end.png" width="780" height="1688" loading="lazy" alt="The end of a route: The drum answers, three gold stars, the three goals met, and a Next route button."></div>
+      </div>
+    </section>
+
+    <section aria-labelledby="cost">
+      <h2 id="cost">What it costs</h2>
+      <p class="plain">Free to play. No ads. No account. Nothing about you is collected.</p>
+      <p class="note">All 60 routes and the Daily Route are free. Three purchases are optional; prices are shown in the App Store.</p>
+      <table class="cost" aria-label="Optional purchases">
+        <tr><th scope="row">Long Parade</th><td>An endless course that keeps getting harder. Bought once.</td></tr>
+        <tr><th scope="row">Lion Coats</th><td>Five coats for the lion. Looks only. Bought once.</td></tr>
+        <tr><th scope="row">Bell Box</th><td>Three of each help. Can be bought again.</td></tr>
+      </table>
+    </section>
+
+    <section class="closing">
+      <p class="serif">The drum is waiting. Raise the lion.</p>
+      <span class="soon">Coming soon to the App Store.</span>
+    </section>
+  </main>
+
+  <footer>
+    <a href="support.html">Support</a>
+    <a href="privacy.html">Privacy Policy</a>
+    <span>© 2026 Nguyen Van Lam</span>
+  </footer>
+</div>
+</body>
+</html>
